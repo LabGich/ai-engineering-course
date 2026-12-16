@@ -37,41 +37,41 @@ By completing this curriculum, you should aim to:
 
 ## Technology Stack
 
-# Not limited to:
+Not limited to:
 
-| Area              | Technologies 
-| Programming       | Python, TypeScript 
-| Backend           | FastAPI 
-| Database          | PostgreSQL, pgvector 
-| Web frontend      | React, TypeScript 
-| Mobile            | React Native, TypeScript 
-| Machine Learning  | scikit-learn, selected Python ML libraries 
-| AI integration    | LLM APIs, embeddings, structured outputs 
-| AI architecture   | RAG, tool calling, agent workflows 
-| Infrastructure    | Docker, Git, GitHub 
+Area              Technologies 
+Programming       Python, TypeScript 
+Backend           FastAPI 
+Database          PostgreSQL, pgvector 
+Web frontend      React, TypeScript 
+Mobile            React Native, TypeScript 
+Machine Learning  scikit-learn, selected Python ML libraries 
+AI integration    LLM APIs, embeddings, structured outputs 
+AI architecture   RAG, tool calling, agent workflows 
+Infrastructure    Docker, Git, GitHub 
 
 Tools and frameworks will be introduced as they become relevant.
 
 ## Curriculum
 
-| Module    Topic                                           Status 
+Module  Topic                                           Status 
 
-| 01 |      AI Fundamentals                                 | Complete |
-| 02 |      Machine Learning: How Machines Learn            | Planned |
-| 03 |      Neural Networks and Deep Learning               | Planned |
-| 04 |      Transformers and Attention Mechanisms           | Planned |
-| 05 |      Large Language Models (LLMs)                    | Planned |
-| 06 |      LLM Inference, Tokens and Context Windows       | Planned |
-| 07 |      Working with AI Model APIs                      | Planned |
-| 08 |      Prompt Engineering and Structured Outputs       | Planned |
-| 09 |      Embeddings and Vector Databases                 | Planned |
-| 10 |      Retrieval-Augmented Generation (RAG)            | Planned |
-| 11 |      AI Agents and Tool Calling                      | Planned |
-| 12 |      I Application Architecture                      | Planned |
-| 13 |      AI and Data Engineering                         | Planned |
-| 14 |      Fine-tuning and Model Customisation             | Planned |
-| 15 |      AI Testing, Evaluation, Security and Deployment | Planned |
-| 16 |      Production AI Engineering | Planned |
+01      AI Fundamentals                                 Complete
+02      Machine Learning: How Machines Learn            Planned
+03      Neural Networks and Deep Learning               Planned
+04      Transformers and Attention Mechanisms           Planned
+05      Large Language Models (LLMs)                    Planned
+06      LLM Inference, Tokens and Context Windows       Planned
+07      Working with AI Model APIs                      Planned
+08      Prompt Engineering and Structured Outputs       Planned
+09      Embeddings and Vector Databases                 Planned
+10      Retrieval-Augmented Generation (RAG)            Planned
+11      AI Agents and Tool Calling                      Planned
+12      I Application Architecture                      Planned
+13      AI and Data Engineering                         Planned
+14      Fine-tuning and Model Customisation             Planned
+15      AI Testing, Evaluation, Security and Deployment Planned
+16      Production AI Engineering                       Planned
 
 See [Learning Roadmap](docs/learning/roadmap.md).
 
