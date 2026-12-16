@@ -1,0 +1,33 @@
+
+# Learning Progress Tracker
+
+This document records the completion status of the curriculum.
+
+Module  Topic                                           Status      Notes
+
+01      AI Fundamentals                                 Complete    AI terminology, ML categories, predictive vs generative AI, training and inference
+02      Machine Learning                                Planned     Next module
+03      Neural Networks and Deep Learning               Planned | |
+04      Transformers and Attention Mechanisms           Planned | |
+05      Large Language Models (LLMs)                    Planned | |
+06      LLM Inference, Tokens and Context Windows       Planned | |
+07      Working with AI Model APIs                      Planned | |
+08      Prompt Engineering and Structured Outputs       Planned | |
+09      Embeddings and Vector Databases                 Planned | |
+10      Retrieval-Augmented Generation (RAG)            Planned | |
+11      AI Agents and Tool Calling                      Planned | |
+12      AI Application Architecture                     Planned | |
+13      AI and Data Engineering                         Planned | |
+14      Fine-tuning and Model Customisation             Planned | |
+15      AI Testing, Evaluation, Security and Deployment Planned | |
+16      Production AI Engineering                       Planned | |
+
+## Status Definitions
+
+- Planned: Not yet studied.
+- In Progress: Currently being studied or revised.
+- Complete: Learning material, exercises, and assessment have been reviewed.
+
+## Publishing Rule
+
+Only mark a module Complete when its learning material is complete and the module has been studied and reviewed.
