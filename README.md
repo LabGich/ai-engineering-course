@@ -39,7 +39,9 @@ By completing this curriculum, you should aim to:
 
 Not limited to:
 
-Area              Technologies 
+```text
+Area              Technologies
+
 Programming       Python, TypeScript 
 Backend           FastAPI 
 Database          PostgreSQL, pgvector 
@@ -48,12 +50,14 @@ Mobile            React Native, TypeScript
 Machine Learning  scikit-learn, selected Python ML libraries 
 AI integration    LLM APIs, embeddings, structured outputs 
 AI architecture   RAG, tool calling, agent workflows 
-Infrastructure    Docker, Git, GitHub 
+Infrastructure    Docker, Git, GitHub
+```
 
 Tools and frameworks will be introduced as they become relevant.
 
 ## Curriculum
 
+```text
 Module  Topic                                           Status 
 
 01      AI Fundamentals                                 Complete
@@ -72,6 +76,7 @@ Module  Topic                                           Status
 14      Fine-tuning and Model Customisation             Planned
 15      AI Testing, Evaluation, Security and Deployment Planned
 16      Production AI Engineering                       Planned
+```
 
 See [Learning Roadmap](docs/learning/roadmap.md).
 
