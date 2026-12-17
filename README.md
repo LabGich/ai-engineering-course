@@ -61,8 +61,8 @@ Tools and frameworks will be introduced as they become relevant.
 Module  Topic                                           Status 
 
 01      AI Fundamentals                                 Complete
-02      Machine Learning: How Machines Learn            Planned
-03      Neural Networks and Deep Learning               Planned
+02      Machine Learning: How Machines Learn            Complete
+03      Neural Networks and Deep Learning               Complete
 04      Transformers and Attention Mechanisms           Planned
 05      Large Language Models (LLMs)                    Planned
 06      LLM Inference, Tokens and Context Windows       Planned
