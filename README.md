@@ -71,7 +71,7 @@ Module  Topic                                           Status
 09      Embeddings and Vector Databases                 Planned
 10      Retrieval-Augmented Generation (RAG)            Planned
 11      AI Agents and Tool Calling                      Planned
-12      I Application Architecture                      Planned
+12      AI Application Architecture                     Planned
 13      AI and Data Engineering                         Planned
 14      Fine-tuning and Model Customisation             Planned
 15      AI Testing, Evaluation, Security and Deployment Planned
