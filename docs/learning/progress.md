@@ -7,7 +7,7 @@ Module  Topic                                           Status      Notes
 
 01      AI Fundamentals                                 Complete    AI terminology, ML categories, predictive vs generative AI, training and inference
 02      Machine Learning                                Complete    Datasets, features, labels, training, preprocessing, validation, overfitting, evaluation and scikit-learn
-03      Neural Networks and Deep Learning               Planned | |
+03      Neural Networks and Deep Learning               Complete    Neural network architecture, neurons, activation functions, backpropagation and PyTorch.
 04      Transformers and Attention Mechanisms           Planned | |
 05      Large Language Models (LLMs)                    Planned | |
 06      LLM Inference, Tokens and Context Windows       Planned | |
