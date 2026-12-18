@@ -1,0 +1,60 @@
+
+# Module 04: References and Further Reading
+
+## Original Transformer Research
+
+### Attention Is All You Need
+
+Vaswani et al. (2017).
+
+The original research introducing the Transformer architecture.
+
+https://arxiv.org/abs/1706.03762
+
+## Hugging Face Documentation
+
+### How Do Transformers Work?
+
+A practical explanation of attention, Transformer architectures, and sequence processing.
+
+https://huggingface.co/docs/course/chapter1/4
+
+### Transformer Architectures
+
+Learn about different Transformer model families and architectures.
+
+https://huggingface.co/docs/transformers/model_summary
+
+## PyTorch Documentation
+
+### Scaled Dot-Product Attention
+
+Documentation for PyTorch's attention implementation.
+
+https://docs.pytorch.org/docs/stable/generated/torch.nn.functional.scaled_dot_product_attention.html
+
+### Transformer Encoder
+
+Reference implementation of a Transformer encoder.
+
+https://docs.pytorch.org/docs/stable/generated/torch.nn.TransformerEncoder.html
+
+### Neural Network Module
+
+Documentation for building neural networks using torch.nn.
+
+https://docs.pytorch.org/docs/stable/nn.html
+
+## Recommended Reading
+
+Prioritise these resources:
+
+1. The Hugging Face explanation of Transformers.
+2. The attention section of the original Transformer paper.
+3. PyTorch's scaled dot-product attention documentation.
+
+## Notes
+
+The original research paper is included as the primary architectural reference.
+
+For practical implementation, PyTorch and Hugging Face documentation are preferred.
