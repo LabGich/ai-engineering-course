@@ -9,7 +9,7 @@ Module  Topic                                           Status      Notes
 02      Machine Learning                                Complete    Datasets, features, labels, training, preprocessing, validation, overfitting, evaluation and scikit-learn
 03      Neural Networks and Deep Learning               Complete    Neural network architecture, neurons, activation functions, backpropagation and PyTorch.
 04      Transformers and Attention Mechanisms           Complete    Tokenisation, positional information, QKV, self-attention, masking and Transformer architectures.
-05      Large Language Models (LLMs)                    Planned | |
+05      Large Language Models (LLMs)                    Complete    LLM training, next-token prediction, prompting, fine-tuning, hallucinations and pretrained model integration.
 06      LLM Inference, Tokens and Context Windows       Planned | |
 07      Working with AI Model APIs                      Planned | |
 08      Prompt Engineering and Structured Outputs       Planned | |
