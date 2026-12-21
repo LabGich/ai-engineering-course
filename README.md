@@ -65,7 +65,7 @@ Module  Topic                                           Status
 03      Neural Networks and Deep Learning               Complete
 04      Transformers and Attention Mechanisms           Complete
 05      Large Language Models (LLMs)                    Complete
-06      LLM Inference, Tokens and Context Windows       Planned
+06      LLM Inference, Tokens and Context Windows       Complete
 07      Working with AI Model APIs                      Planned
 08      Prompt Engineering and Structured Outputs       Planned
 09      Embeddings and Vector Databases                 Planned
