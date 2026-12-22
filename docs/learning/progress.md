@@ -11,7 +11,7 @@ Module  Topic                                           Status      Notes
 04      Transformers and Attention Mechanisms           Complete    Tokenisation, positional information, QKV, self-attention, masking and Transformer architectures.
 05      Large Language Models (LLMs)                    Complete    LLM training, next-token prediction, prompting, fine-tuning, hallucinations and pretrained model integration.
 06      LLM Inference, Tokens and Context Windows       Complete    Tokenisation, context management, generation, KV caching, streaming, latency and API cost estimation.
-07      Working with AI Model APIs                      Planned | |
+07      Working with AI Model APIs                      Complete    OpenAI Responses API, FastAPI, async integration, provider abstraction, streaming, error handling and frontend integration.
 08      Prompt Engineering and Structured Outputs       Planned | |
 09      Embeddings and Vector Databases                 Planned | |
 10      Retrieval-Augmented Generation (RAG)            Planned | |
